@@ -1,98 +1,185 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="TODO: one-sentence description of this page">
-<title>Resources | CyberSafe: Password Security and MFA</title>
-<!-- TODO: add Google Fonts link here (Figma uses Space Grotesk + Space Mono) -->
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Quiz, quick answers, references, and AI usage declaration.">
+  <title>Resources | CyberSafe: Password Security and MFA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;family=Space+Mono&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<!-- ===== NAV (same on every page) ===== -->
-<header class="site-nav">
-  <div class="wrap">
-    <a class="logo" href="index.html">cyber<span>safe</span></a>
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="index.html">Learn</a></li>
-        <li><a href="content.html#password-lab">Password lab</a></li>
-        <li><a href="content.html#mfa">MFA guide</a></li>
-        <li><a href="resources.html">Resources</a></li>
-      </ul>
-    </nav>
-    <a class="btn" href="resources.html#quiz">Test your knowledge</a>
-  </div>
-  <!-- TODO: add aria-current="page" to the link of the page you're on -->
-</header>
-
-<main>
-<!-- ===== QUIZ ===== -->
-<section id="quiz">
-  <div class="wrap">
-    <h1>TODO: quiz heading</h1>
-    <h3>TODO: question</h3>
-    <!-- TODO: answer choices. Hint: <details><summary> opens/closes with no JavaScript -->
-    <details>
-      <summary>A. TODO</summary>
-      <p>TODO: feedback</p>
-    </details>
-  </div>
-</section>
-
-<!-- ===== FAQ + LINKS ===== -->
-<section class="faq">
-  <div class="wrap">
-    <h2>TODO: FAQ heading</h2>
-    <details>
-      <summary>TODO: question</summary>
-      <p>TODO: answer</p>
-    </details>
-    <ul class="refs">
-      <li><a href="https://www.cisa.gov/secure-our-world">CISA Secure Our World</a></li>
-      <li><a href="https://pages.nist.gov/800-63-3/sp800-63b.html">NIST digital identity guidance</a></li>
-    </ul>
-  </div>
-</section>
-
-<!-- ===== REQUIRED FOR SUBMISSION ===== -->
-<section>
-  <div class="wrap">
-    <h2>References and AI usage</h2>
-    <!-- TODO: sources (title, author, date accessed) -->
-    <!-- TODO: AI usage declaration (tools used and what for) -->
-  </div>
-</section>
-
-</main>
-
-<!-- ===== FOOTER (same on every page) ===== -->
-<footer>
-  <div class="wrap">
-    <div class="cols">
-      <div>
-        <a class="logo" href="index.html">cyber<span>safe</span></a>
-        <p>"Think Secure. Stay Safe."</p>
-      </div>
-      <div>
-        <p>Explore</p>
+  <header class="site-nav">
+    <div class="wrap">
+      <a class="logo" href="index.html">cyber<span>safe</span></a>
+      <nav aria-label="Main navigation">
         <ul>
-          <li><a href="content.html#password-lab">Password security</a></li>
-          <li><a href="content.html#mfa">Multi-factor authentication</a></li>
-        </ul>
-      </div>
-      <div>
-        <p>Stay curious</p>
-        <ul>
+          <li><a href="index.html">Learn</a></li>
           <li><a href="content.html#password-lab">Password lab</a></li>
-          <li><a href="resources.html#quiz">Test your knowledge</a></li>
+          <li><a href="content.html#mfa">MFA guide</a></li>
+          <li><a href="resources.html" aria-current="page">Resources</a></li>
         </ul>
+      </nav>
+      <a class="btn small" href="resources.html#quiz">Test your knowledge ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="how-to">
+      <div class="wrap split">
+        <div>
+          <p class="label">How-to guide</p>
+          <h1 class="u10">Turn on MFA in 15 minutes.</h1>
+          <p class="muted">Protect your most important account first, usually your email. If someone can get into your email, they can reset the password on almost everything else.</p>
+        </div>
+        <ol class="steps">
+          <li><strong>Open your security settings</strong>Sign in, then look for Security, Login &amp; security, or Account settings.</li>
+          <li><strong>Find the MFA option</strong>It may be called 2-Step Verification, Two-factor authentication, or Multi-factor authentication.</li>
+          <li><strong>Pick the strongest method offered</strong>Choose a passkey or security key if available, otherwise an authenticator app. Use SMS only if nothing else is offered.</li>
+          <li><strong>Link and confirm it</strong>Scan the QR code with your authenticator app, then type the code it shows to confirm.</li>
+          <li><strong>Save your recovery codes</strong>Print them or store them offline. Do not leave them in your inbox or a screenshot in your gallery.</li>
+          <li><strong>Test it</strong>Sign out and sign back in to make sure the second step works.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="dark">
+      <div class="wrap split">
+        <div>
+          <p class="label u9">Checklist</p>
+          <h2>Is your account protected?</h2>
+          <p>Go through this list for your email, school, and social media accounts.</p>
+        </div>
+        <ul class="tips">
+          <li><strong>Long, unique password</strong><span>16+ characters, different on every account.</span></li>
+          <li><strong>Password manager in use</strong><span>It creates and remembers your passwords for you.</span></li>
+          <li><strong>MFA turned on</strong><span>Email, school portal, and social accounts first.</span></li>
+          <li><strong>Strongest method chosen</strong><span>Passkey or security key, then authenticator app, then SMS.</span></li>
+          <li><strong>Recovery codes saved offline</strong><span>Somewhere safe, not in your inbox.</span></li>
+          <li><strong>Codes never shared</strong><span>No one legitimate will ask you for a verification code.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <div class="wrap">
+        <div class="quiz">
+          <div>
+            <p class="label">Put your know-how to the test</p>
+            <h2 class="u10">Think you&rsquo;re hard to hack?</h2>
+            <p>Pick an answer, then open it to check.</p>
+          </div>
+          <div class="quiz-card">
+            <p class="label">Quick check 1 / 3</p>
+            <h3>Which account needs MFA?</h3>
+            <details>
+              <summary>A. Only my banking account</summary>
+              <p>Not quite. Attackers also go after email and school accounts.</p>
+            </details>
+            <details>
+              <summary>B. Only my campus email</summary>
+              <p>Not quite. Other accounts hold personal data too.</p>
+            </details>
+            <details>
+              <summary>C. Every account that supports it</summary>
+              <p>Correct. MFA is worth turning on wherever it is offered.</p>
+            </details>
+
+            <p class="label u15">Quick check 2 / 3</p>
+            <h3>Where should recovery codes go?</h3>
+            <details>
+              <summary>A. In my email inbox</summary>
+              <p>Not quite. If your email is hacked, so are your codes.</p>
+            </details>
+            <details>
+              <summary>B. Somewhere safe and offline</summary>
+              <p>Correct. Print them or store them in a secure place away from your accounts.</p>
+            </details>
+
+            <p class="label u15">Quick check 3 / 3</p>
+            <h3>Someone texts asking for the code you just received. What do you do?</h3>
+            <details>
+              <summary>A. Send it, they said it&rsquo;s urgent</summary>
+              <p>Never. A request for your code is a warning sign of a scam.</p>
+            </details>
+            <details>
+              <summary>B. Don&rsquo;t share it, and secure your account</summary>
+              <p>Correct. Real support teams never ask for your verification code.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq u6">
+      <div class="wrap split">
+        <div>
+          <p class="label">Good questions. Straight answers.</p>
+          <h2>Let&rsquo;s clear a few things up.</h2>
+          <p class="muted">Less confusion. More confidence.</p>
+        </div>
+        <div>
+          <details open>
+            <summary>Is it okay to reuse a really strong password?</summary>
+            <p>No. One breach can put all your accounts at risk. Use a unique password for every account and save it in a password manager.</p>
+          </details>
+          <details open>
+            <summary>Can MFA stop every attack?</summary>
+            <p>No single tool can. MFA adds protection, but fake login pages can still steal some codes. Passkeys and security keys offer phishing-resistant sign-in.</p>
+          </details>
+          <details open>
+            <summary>What if I lose my phone?</summary>
+            <p>Use a backup method or recovery code you saved in advance. For a campus account, contact your college&rsquo;s IT support team.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="references">
+      <div class="wrap">
+        <p class="label">Keep learning</p>
+        <h2>References</h2>
+        <p class="muted">Replace the bracketed dates with the day your group opened each page.</p>
+        <ul class="refs">
+          <li>CISA. <em>Secure Our World: Turn on MFA</em>. <a href="https://www.cisa.gov/secure-our-world/turn-on-mfa">https://www.cisa.gov/secure-our-world/turn-on-mfa</a> [Accessed: date]</li>
+          <li>CISA. <em>Secure Our World: Use Strong Passwords</em>. <a href="https://www.cisa.gov/secure-our-world/use-strong-passwords">https://www.cisa.gov/secure-our-world/use-strong-passwords</a> [Accessed: date]</li>
+          <li>NIST. <em>Digital Identity Guidelines: Authentication and Lifecycle Management (SP 800-63B)</em>. <a href="https://pages.nist.gov/800-63-3/sp800-63b.html">https://pages.nist.gov/800-63-3/sp800-63b.html</a> [Accessed: date]</li>
+          <li>FIDO Alliance. <em>Passkeys</em>. <a href="https://fidoalliance.org/passkeys/">https://fidoalliance.org/passkeys/</a> [Accessed: date]</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dark">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <a class="logo" href="index.html">cyber<span>safe</span></a>
+          <p class="quote u8">&ldquo;Think Secure. Stay Safe.&rdquo;</p>
+          <p>A little awareness goes a long way.</p>
+        </div>
+        <div>
+          <p class="label">Explore</p>
+          <ul>
+            <li><a href="content.html#password-lab">Password security</a></li>
+            <li><a href="content.html#mfa">Multi-factor authentication</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="label">Stay curious</p>
+          <ul>
+            <li><a href="content.html#password-lab">Password lab</a></li>
+            <li><a href="resources.html#quiz">Test your knowledge</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="small">
+        <span>&copy; 2026 CyberSafe. IT 111 Final Project. Group members: Member 1, Member 2, Member 3, Member 4</span>
+        <span class="lime">Learn it. Practice it. Pass it on.</span>
       </div>
     </div>
-    <p>&copy; 2026 CyberSafe. IT 111 Final Project. Group members: TODO names</p>
-  </div>
-</footer>
-
+  </footer>
 </body>
 </html>
