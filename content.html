@@ -43,19 +43,80 @@
   </div>
 </section>
 
-<!-- ===== MFA GUIDE ===== -->
+<!-- MFA ni saykeeee -->
 <section id="mfa">
   <div class="wrap">
-    <h2>TODO: heading</h2>
-    <ol class="steps">
-      <!-- TODO: 3 steps to turn on MFA -->
-      <li></li>
-    </ol>
+    <p class="label">02 / Multi-factor authentication</p>
+    <h2>A stolen password shouldn&rsquo;t be an all-access pass.</h2>
+    <p class="muted">Add a second proof that it&rsquo;s really you.</p>
 
-    <!-- TODO: "something you know + something you have" diagram -->
-    <div class="factors"></div>
+    <div class="split u15">
+      <ol class="steps">
+        <li><strong>Find your security settings</strong>Start with your email, campus portal, and social accounts.</li>
+        <li><strong>Choose a stronger second factor</strong>Use a security key or authenticator app when available.</li>
+        <li><strong>Save your recovery codes</strong>Store them somewhere safe, not in your inbox.</li>
+      </ol>
+
+      <div>
+        <div class="factors">
+          <p class="label">How a safer sign-in works</p>
+          <div class="factor-row">
+            <div class="factor">
+              <p class="label">01 / Something you know</p>
+              <div class="code">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</div>
+              Your unique password
+            </div>
+            <b class="u11" aria-hidden="true">+</b>
+            <div class="factor">
+              <p class="label">02 / Something you have</p>
+              <div class="code">2 4 8 &nbsp;6 1 9</div>
+              A code from your app
+            </div>
+          </div>
+          <p class="u1">✓ Password + second factor = better protection</p>
+        </div>
+        <p class="label u16">Be extra sure</p>
+        <p>Never share a code or approve a login you didn&rsquo;t start.</p>
+      </div>
+    </div>
+
+    <h3 class="u17">Which second factor should you use?</h3>
+    <p class="muted">MFA comes in several forms. They are not equally strong, so pick the strongest one an account offers.</p>
+
+    <div class="paths">
+      <article class="path">
+        <p class="label">Good</p>
+        <h3>Text message (SMS) code</h3>
+        <p class="muted">A code is texted to your phone. It is easy to set up, but codes can be intercepted or a phone number can be taken over. Better than no MFA at all.</p>
+        <ul class="chips">
+          <li>Easy</li>
+          <li>Weakest option</li>
+        </ul>
+      </article>
+
+      <article class="path">
+        <p class="label">Better</p>
+        <h3>Authenticator app</h3>
+        <p class="muted">An app on your phone generates a new short-lived code every few seconds. It works without a signal and is harder to hijack than SMS.</p>
+        <ul class="chips">
+          <li>Free</li>
+          <li>Works offline</li>
+        </ul>
+      </article>
+
+      <article class="path lime">
+        <p class="label">Best</p>
+        <h3>Passkeys &amp; security keys</h3>
+        <p>A passkey or a physical key proves it&rsquo;s really you and only works on the real website, so fake login pages can&rsquo;t steal it.</p>
+        <ul class="chips">
+          <li>Phishing-resistant</li>
+          <li>Not on every site yet</li>
+        </ul>
+      </article>
+    </div>
   </div>
 </section>
+
 
 </main>
 
