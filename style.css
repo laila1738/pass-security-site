@@ -4,18 +4,72 @@
    ========================================================= */
 
 /* 1. Colors and fonts (values from the design; change if Figma differs) */
-:root{
-  --lime:#d8ff00;
-  --ink:#1a1a17;
-  --cream:#f2f0e8;
-  --sans:"Space Grotesk",system-ui,sans-serif;
-  --mono:"Space Mono",monospace;
+:root {
+    /* Color Palette */
+    --cyan: #0DB8D3;
+    --blue: #1B7FDC;
+    --deep: #065B98;
+    --navy: #193546;
+    --navy-deep: #112634;
+    --navy-raise: #214456;
+    --text: #EAF5FA;
+    --muted: #9CC4D6;
+    --line: rgba(13, 184, 211, 0.28);
+    --glass: rgba(255, 255, 255, 0.05);
+
+    /* Font */
+    --font-sans: "Space Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --font-mono: "Space Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+
+    --radius: 14px;
+    --radius-sm: 8px;
+    --max: 1100px;
 }
 
 /* 2. Base */
-*{box-sizing:border-box}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans)}
+*{box-sizing:border-box;}
+html {scroll-behavior: smooth;
+      scroll-padding-top:90px}
+
+body{margin: 0;
+    background:
+        radial-gradient(900px 500px at 85% -5%, rgba(13, 184, 211, 0.22), transparent 60%),
+        radial-gradient(900px 600px at -10% 40%, rgba(27, 127, 220, 0.18), transparent 60%),
+        var(--navy);
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-size: 1.05rem;
+    line-height: 1.65;
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;}
 /* TODO: headings sizes, links, paragraph spacing */
+h1,
+h2,
+h3 {
+    margin: 0 0 0.5em;
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 6vw, 4.2rem);
+}
+
+h2 {
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+}
+
+h3 {
+    font-size: 1.5rem;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+}
+
+p {
+    margin: 0 0 1em;
+    max-width: 62ch;
+}
 
 /* 3. Layout helper: centers content. Used on every page. */
 .wrap{max-width:78rem;margin:0 auto;padding:0 1.5rem}
