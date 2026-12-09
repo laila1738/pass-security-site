@@ -5,21 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Learn how to build unbreakable passwords and set up multi-factor authentication to protect your digital accounts.">
 <title>Home | CyberSafe: Password Security and MFA</title>
-<!-- TODO: add Google Fonts link here (Figma uses Space Grotesk + Space Mono) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%94%90%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- ===== NAV (same on every page) ===== -->
 <header class="site-nav">
   <div class="wrap">
     <a class="logo" href="index.html">cyber<span>safe</span></a>
     <nav aria-label="Main navigation">
       <ul>
-        <li><a href="index.html">Learn</a></li>
+        <li><a href="index.html" aria-current="page">Learn</a></li>
         <li><a href="content.html#password-lab">Password lab</a></li>
         <li><a href="content.html#mfa">MFA guide</a></li>
         <li><a href="resources.html">Resources</a></li>
@@ -27,12 +26,9 @@
     </nav>
     <a class="btn" href="resources.html#quiz">Test your knowledge</a>
   </div>
-  <!-- TODO: add aria-current="page" to the link of the page you're on -->
 </header>
 
-  <br>
-<main>
-  <!-- ===== INTRODUCTION ===== -->
+<main id="main">
 <section class ="introduction">
   <div class="wrap">
     <p class="tag">ABOUT CYBERSAFE</p>
@@ -40,7 +36,8 @@
     <p>
       In today's digital world, almost everyone uses online accounts for communication, education, banking, shopping, and entertainment.
       These accounts contain personal and sensitive information that needs to be protected from cyber threats and unauthorized access.
-   <p>
+    </p>
+    <p>
     Password security protects digital identity by blocking unauthorized access to personal accounts. Strong, unique passwords reduce credential stuffing and 
     guessing attacks, yet passwords alone cannot stop every breach.
    </p>
@@ -51,7 +48,6 @@
   </div>
 </section>
 
-<!-- ===== OBJECTIVES ===== -->
 <section id="objectives">
   <div class="wrap">
     <h2>Learning Objectives</h2>
@@ -63,8 +59,7 @@
     </ul>
   </div>
 </section>
-<br>
-<!-- ===== HERO ===== -->
+
 <section class="hero">
   <div class="wrap">
     <p class="tag">YOUR DIGITAL LIFE. PROTECTED.</p>
@@ -73,7 +68,6 @@
     <a class="btn" href="content.html#password-lab"> Test your password </a>
     <a class="btn ghost" href="content.html#mfa"> Explore MFA </a>
 
-    <!-- TODO: "preview" card (mock account with password field, strength bar, MFA badge) -->
     <div class="preview"> 
     <div class="preview-header">
         <span class="preview-user"> juan.delacruz@example.com</span>
@@ -84,21 +78,17 @@
         <input id="mock-pass" type="password" value="correct-horse-battery-staple" readonly>
       </div>
       <div class="strength-meter">
-        <div class="strength-bar" style="width: 100%;"></div>
+        <div class="strength-bar"></div>
       </div>
-      <p class="strength-label">Strength: <strong> Very Strong </strong> (28 characters)</p
+      <p class="strength-label">Strength: <strong> Very Strong </strong> (28 characters)</p>
     </div>
   </div>
 </section>
 
-  <br>
-<!-- ===== 3-TIP STRIP ===== -->
 <div class="strip">
   <div class="wrap">
-    <!-- TODO: 3 items (make it long / make it unique / double up) -->
     <h3> Tips When Creating Passwords</h3>
     <p>Consider keeping the following recommendations in mind as a standard for secure passwords:</p>
-    <br>
     <div> 
       <strong> ● Prioritize length over complexity </strong>
       <p> Four random words beat a short password full of symbols. Aim for 16+ characters. </p> 
@@ -114,9 +104,7 @@
   </div>
 </div>
 
-  <br>
-<!-- ===== TWO LEARNING PATHS ===== -->
-<section>
+<section class="learning-paths">
   <div class="wrap">
     <p class="tag">START LEARNING</p>
     <h2>Build stronger digital defenses.</h2>
@@ -141,10 +129,9 @@
   </div>
 </section>
 
-<!-- ===== QUIZ TEASER ===== -->
-<section>
+<section class="quiz-teaser">
   <div class="wrap">
-    <p class = "tag"> READY FOR A CHALLENGE? </p>
+    <p class="tag"> READY FOR A CHALLENGE? </p>
     <h2> How cyber-safe are you? </h2>
     <p>
       Put your knowledge to the test! Take our quick quiz and
@@ -157,7 +144,6 @@
 
 </main>
 
-<!-- ===== FOOTER (same on every page) ===== -->
 <footer>
   <div class="wrap">
     <div class="cols">
