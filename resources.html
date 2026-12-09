@@ -8,7 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;family=Space+Mono&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%94%90%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-nav">
@@ -22,11 +23,11 @@
           <li><a href="resources.html" aria-current="page">Resources</a></li>
         </ul>
       </nav>
-      <a class="btn small" href="resources.html#quiz">Test your knowledge ↗</a>
+      <a class="btn small" href="resources.html#quiz">Test your knowledge </a>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section id="how-to">
       <div class="wrap split">
         <div>
@@ -137,20 +138,34 @@
       </div>
     </section>
 
-    <section id="references">
-      <div class="wrap">
+<section id="references-and-ai">
+  <div class="wrap">
+    <div class="split">
+
+      
+      <div class="info-card">
         <p class="label">Keep learning</p>
         <h2>References</h2>
-        <p class="muted">Replace the bracketed dates with the day your group opened each page.</p>
         <ul class="refs">
-          <li>CISA. <em>Secure Our World: Turn on MFA</em>. <a href="https://www.cisa.gov/secure-our-world/turn-on-mfa">https://www.cisa.gov/secure-our-world/turn-on-mfa</a> [Accessed: date]</li>
-          <li>CISA. <em>Secure Our World: Use Strong Passwords</em>. <a href="https://www.cisa.gov/secure-our-world/use-strong-passwords">https://www.cisa.gov/secure-our-world/use-strong-passwords</a> [Accessed: date]</li>
-          <li>NIST. <em>Digital Identity Guidelines: Authentication and Lifecycle Management (SP 800-63B)</em>. <a href="https://pages.nist.gov/800-63-3/sp800-63b.html">https://pages.nist.gov/800-63-3/sp800-63b.html</a> [Accessed: date]</li>
-          <li>FIDO Alliance. <em>Passkeys</em>. <a href="https://fidoalliance.org/passkeys/">https://fidoalliance.org/passkeys/</a> [Accessed: date]</li>
+          <li>CISA. <em>Secure Our World: Turn on MFA</em>. <a href="https://cisa.gov">https://cisa.gov</a> Accessed: December 2026</li>
+          <li>CISA. <em>Secure Our World: Use Strong Passwords</em>. <a href="https://cisa.gov">https://cisa.gov</a> Accessed: December 2026</li>
+          <li>NIST. <em>Digital Identity Guidelines: Authentication and Lifecycle Management (SP 800-63B)</em>. <a href="https://nist.gov">https://nist.gov</a> Accessed: December 2026</li>
+          <li>FIDO Alliance. <em>Passkeys</em>. <a href="https://fidoalliance.org">https://fidoalliance.org</a> Accessed: December 2026</li>
         </ul>
       </div>
-    </section>
-  </main>
+
+      <div class="info-card" id="ai-declaration">
+        <p class="label">Transparency</p>
+        <h2>AI Usage Declaration</h2>
+        <p class="muted">We used AI tools to help draft starter code and content, brainstorm, and debug. All content was reviewed, tested, and verified by group members.</p>
+        <ul class="refs">
+          <li><strong>Claude</strong> &mdash; Used to draft starter HTML/CSS and page content, and debug code. All output was reviewed, tested, and verified by group members.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
 
   <footer class="dark">
     <div class="wrap">
