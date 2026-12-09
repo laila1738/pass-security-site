@@ -1,245 +1,254 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="TODO: one-sentence description of this page">
-<title>Passwords and MFA | CyberSafe: Password Security and MFA</title>
-<!-- TODO: add Google Fonts link here (Figma uses Space Grotesk + Space Mono) -->
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Build strong passphrases and learn how multi-factor authentication protects your accounts.">
+  <title>Passwords and MFA | CyberSafe</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%90%3C/text%3E%3C/svg%3E">
+  
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- ===== NAV (same on every page) ===== -->
-<header class="site-nav">
-  <div class="wrap">
-    <a class="logo" href="index.html">cyber<span>safe</span></a>
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="index.html">Learn</a></li>
-        <li><a href="content.html#password-lab">Password lab</a></li>
-        <li><a href="content.html#mfa">MFA guide</a></li>
-        <li><a href="resources.html">Resources</a></li>
-      </ul>
-    </nav>
-    <a class="btn" href="resources.html#quiz">Test your knowledge</a>
-  </div>
-  <!-- TODO: add aria-current="page" to the link of the page you're on -->
-</header>
-
-<main>
-
-  <!----Before sa password lab - Telmo --->
-<section id="small-habits -strong-defense" >
-	<div class="wrap">
-		<p class="label">The basics, without the boring.</p>
-			<h2>Strong habits. Stronger defenses.</h2>
-			<p>Two essentials. A safer digital life. Start with what you need.</p>
-	
-		<div>
-			<div class="password-fight">
-				<p class="label">Learning path / 01</p>
-				<p>↗</p> <!--Arrow sa upper left corner-->
-				<h3>Passwords that put up a fight.</h3>
-				<p>Go beyond your pet's name. Learn to create long, unique<br> passwords—and let a password manager do the heavy lifting.</p>
-				
-				<div>
-					<div class="smallbox1">
-						<p>Passphrases</p>
-					</div>
-					<div class="smallbox2">
-						<p>Password managers</p>
-					</div>
-				</div>
-				
-				<p>Build a better password →</p> <!-- arrow at the end-->
-				<p>5 min read</p>
-			</div>
-		</div>
-		
-		<div>
-			<div class="password-isnt-whole-plan">
-				<p class="label">Learning path / 02</p>
-				<p>↗</p> <!-- Arrow up sa upper left corner-->
-				<h3>One password isn't the whole plan.</h3>
-				<p>Give your accounts a backup line of defense. Discover<br> how MFA keeps a stolen password from being enough.</p>
-				
-				<div>
-					<div class="smallbox1">
-						<p>Authenticator apps</p>
-					</div>
-					<div class="smallbox2">
-						<p>Passkeys & security keys</p>
-					</div>
-				</div>
-				
-				<p>Get to know MFA →</p> <!-- arrow here at the end-->
-				<p>5 min read</p>
-			</div>
-		</div>
-	</div>
-</section>
-  
-<!-- ===== PASSWORD LAB ===== -->
-<section id="password-lab">
-  <div class="wrap">
-    <p class="label">01 / The Password lab
-    <h1>Long beats<br>complicated.</h1>
-    <p>A memorable passphrase can be easier to use<br> and hard to guess. Length matters—so does<br> keeping it unique to each account.</p>
-    <ul class="tips">
-      <!-- TODO: 3 tips (16+ characters, unrelated words, password manager) -->
-      <li><strong>16+ characters</strong> Give attackers more to guess.</li>
-      <li><strong>Unrelated words</strong> Skip names, birthdays, and common phrases.</li>
-      <li><strong>A password manager</strong> Generate and save a unique password everytime.</li>
-    </ul>
-    
-       <!----idk if tama ba ni akong nabuhat dinhi lol--->
-    <div>
-     <div class="lab-card">
-    	<p class="label">Try a Stronger Approach</p>
-
-       <div>
-         <div class="smallbox">Example</div>
-       </div>
-    
-    	<h2>Meet your next password habit.</h2>
-    	<p>Four unrelated words. One memorable passphrase.</p>
-
-       <div>
-    		<div class="sample-passphrase">
-    		<p class="label">Example Passphrase</p>
-          
-    			<div class="sample-box">
-    				<div class="box">orbit-cactus-lantern-river</div>
-    			</div>
-    			<h2 >— — — —</h2>
-    			<p>26 characters</p>
-          <p>A good start ✓</p>
-    		</div>
-       </div>
-
-       <!-- Line here in between-->
-
-     <div>
-    	<div class="learn-pattern">
-    	<p class="label">Learn the pattern. Don't use this password.</p>
-    	<p>Choose your own random words or let a password manager<br> generate a unique password. Never enter a real password here.</p>
-    	</div>
-  	</div>
-       
-   </div>
-  </div>
-
-    	<p class="label">Your password is Private. Keep it that way.</p>
+  <header class="site-nav">
+    <div class="wrap">
+      <a class="logo" href="index.html">cyber<span>safe</span></a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Learn</a></li>
+          <li><a href="#password-lab">Password lab</a></li>
+          <li><a href="#mfa">MFA guide</a></li>
+          <li><a href="resources.html">Resources</a></li>
+        </ul>
+      </nav>
+      <a class="btn" href="resources.html#quiz">Test your knowledge</a>
     </div>
-</section>
+  </header>
 
-    <!-- (DONE NA NI) TODO: lab card with example passphrase + strength bars -->
-    <!-- (IGNORE NI THANKS) Question, is this supposed to be the one I did just above this one? i just noticed this rn...-->
+  <main id="main">
 
-<!-- MFA ni saykeeee -->
-<section id="mfa">
-  <div class="wrap">
-    <p class="label">02 / Multi-factor authentication</p>
-    <h2>A stolen password shouldn&rsquo;t be an all-access pass.</h2>
-    <p class="muted">Add a second proof that it&rsquo;s really you.</p>
+    <section id="small-habits-strong-defense">
+      <div class="wrap">
+        <p class="label">The basics, without the boring.</p>
+        <h2>Strong habits. Stronger defenses.</h2>
+        <p class="muted">Two essentials. A safer digital life. Start with what you need.</p>
+        
+        <div class="password-fight">
+          <p class="label">Learning path / 01</p>
+          <p aria-hidden="true">&#8599;</p>
+          <h3>Passwords that put up a fight.</h3>
+          <p>Go beyond your pet's name. Learn to create long, unique passwords&mdash;and let a password manager do the heavy lifting.</p>
+          
+          <div>
+            <div class="smallbox1"><p>Passphrases</p></div>
+            <div class="smallbox2"><p>Password managers</p></div>
+          </div>
+          
+          <p><a href="#password-lab">Build a better password &rarr;</a></p>
+          <p>5 min read</p>
+        </div>
 
-    <div class="split u15">
-      <ol class="steps">
-        <li><strong>Find your security settings</strong>Start with your email, campus portal, and social accounts.</li>
-        <li><strong>Choose a stronger second factor</strong>Use a security key or authenticator app when available.</li>
-        <li><strong>Save your recovery codes</strong>Store them somewhere safe, not in your inbox.</li>
-      </ol>
+        <div class="password-isnt-whole-plan">
+          <p class="label">Learning path / 02</p>
+          <p aria-hidden="true">&#8599;</p>
+          <h3>One password isn't the whole plan.</h3>
+          <p>Give your accounts a backup line of defense. Discover how MFA keeps a stolen password from being enough.</p>
+          
+          <div>
+            <div class="smallbox1"><p>Authenticator apps</p></div>
+            <div class="smallbox2"><p>Passkeys &amp; security keys</p></div>
+          </div>
+          
+          <p><a href="#mfa">Get to know MFA &rarr;</a></p>
+          <p>5 min read</p>
+        </div>
+      </div>
+    </section>
 
-      <div>
-        <div class="factors">
-          <p class="label">How a safer sign-in works</p>
-          <div class="factor-row">
-            <div class="factor">
-              <p class="label">01 / Something you know</p>
-              <div class="code">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</div>
-              Your unique password
+    <section id="password-lab" class="dark">
+      <div class="wrap">
+        <p class="label">01 / The Password lab</p>
+        <h1>Long beats complicated.</h1>
+        <p class="muted">A memorable passphrase can be easier to use and hard to guess. Length matters&mdash;so does keeping it unique to each account.</p>
+
+        <ul class="tips">
+          <li>
+            <strong>16+ characters</strong>
+            <span>Give attackers more to guess.</span>
+          </li>
+          <li>
+            <strong>Unrelated words</strong>
+            <span>Skip names, birthdays, and common phrases.</span>
+          </li>
+          <li>
+            <strong>A password manager</strong>
+            <span>Generate and save a unique password everytime.</span>
+          </li>
+        </ul>
+
+        <div>
+          <div class="lab-card">
+            <p class="label">Try a Stronger Approach</p>
+            <div>
+              <div class="smallbox tag">Example</div>
             </div>
-            <b class="u11" aria-hidden="true">+</b>
-            <div class="factor">
-              <p class="label">02 / Something you have</p>
-              <div class="code">2 4 8 &nbsp;6 1 9</div>
-              A code from your app
+            
+            <h2>Meet your next password habit.</h2>
+            <p class="muted">Four unrelated words. One memorable passphrase.</p>
+
+            <div>
+              <div class="sample-passphrase">
+                <p class="label">Example Passphrase</p>
+                <div class="sample-box">
+                  <div class="box">orbit-cactus-lantern-river</div>
+                </div>
+                <h2 aria-hidden="true">&mdash; &mdash; &mdash; &mdash;</h2>
+                <p>26 characters</p>
+                <p class="u9">A good start &#10003;</p>
+              </div>
+            </div>
+
+            <div>
+              <div class="learn-pattern">
+                <p class="label">Learn the pattern. Don't use this password.</p>
+                <p class="muted">Choose your own random words or let a password manager generate a unique password. Never enter a real password here.</p>
+              </div>
             </div>
           </div>
-          <p class="u1">✓ Password + second factor = better protection</p>
         </div>
-        <p class="label u16">Be extra sure</p>
-        <p>Never share a code or approve a login you didn&rsquo;t start.</p>
+
+        <p class="label">Your password is Private. Keep it that way.</p>
+      </div>
+    </section>
+
+    <section id="mfa">
+      <div class="wrap">
+        <div class="split">
+
+          <div>
+            <p class="label">02 / Multi-factor authentication</p>
+            <h2>A stolen password shouldn&rsquo;t be an all-access pass.</h2>
+            <p class="muted">Add a second proof that it&rsquo;s really you.</p>
+            
+            <ol class="steps">
+              <li>
+                <strong>Find your security settings</strong>
+                Start with your email, campus portal, and social accounts.
+              </li>
+              <li>
+                <strong>Choose a stronger second factor</strong>
+                Use a security key or authenticator app when available.
+              </li>
+              <li>
+                <strong>Save your recovery codes</strong>
+                Store them somewhere safe, not in your inbox.
+              </li>
+            </ol>
+          </div>
+
+          <div class="factors">
+            <p class="label">How a safer sign-in works</p>
+            <div class="factor-row">
+              <div class="factor">
+                <p class="label">01 / Something you know</p>
+                <div class="code">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</div>
+                <p>Your unique password</p>
+              </div>
+              <span class="u11" aria-hidden="true">+</span>
+              <div class="factor">
+                <p class="label">02 / Something you have</p>
+                <div class="code">2 4 8 &nbsp; 6 1 9</div>
+                <p>A code from your app</p>
+              </div>
+            </div>
+            <p class="u1">&#10003; Password + second factor = better protection</p>
+          </div>
+        </div>
+
+        <div class="u15">
+          <p class="label">Be extra sure</p>
+          <p>Never share a code or approve a login you didn't start.</p>
+        </div>
+
+        <figure>
+          <img src="mfa-factors.png" width="1200" height="630" loading="lazy" alt="Diagram titled Two-Factor Authorization. Step 1: enter your usual password. Step 2: get a one-time code from an authenticator app on your phone; the code changes every 30 seconds. Password plus one-time code gives a secure sign-in, and the laptop shows Sign-In Successful.">
+          <figcaption>Figure 1. How two-factor authorization works. Image source: Zykie Labanon, diagram made from Canva.</figcaption>
+        </figure>
+
+        <div class="u17">
+          <h3>Which second factor should you use?</h3>
+          <p class="muted">MFA comes in several forms. They are not equally strong, so pick the strongest one an account offers.</p>
+
+          <div class="paths">
+            <article class="path">
+              <p class="label">Good</p>
+              <h3>Text message (SMS) code</h3>
+              <p class="muted">A code is texted to your phone. It is easy to set up, but codes can be intercepted or a phone number can be taken over. Better than no MFA at all.</p>
+              <ul class="chips">
+                <li>Easy</li>
+                <li>Weakest option</li>
+              </ul>
+            </article>
+
+            <article class="path">
+              <p class="label">Better</p>
+              <h3>Authenticator app</h3>
+              <p class="muted">An app on your phone generates a new short-lived code every few seconds. It works without a signal and is harder to hijack than SMS.</p>
+              <ul class="chips">
+                <li>Free</li>
+                <li>Works offline</li>
+              </ul>
+            </article>
+
+            <article class="path lime">
+              <p class="label">Best</p>
+              <h3>Passkeys &amp; security keys</h3>
+              <p>A passkey or a physical key proves it&rsquo;s really you and only works on the real website, so fake login pages can&rsquo;t steal it.</p>
+              <ul class="chips">
+                <li>Phishing-resistant</li>
+                <li>Not on every site yet</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="dark">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <a class="logo" href="index.html">cyber<span>safe</span></a>
+          <p class="u10">"Think Secure. Stay Safe."</p>
+        </div>
+        <div>
+          <p><strong>Explore</strong></p>
+          <ul>
+            <li><a href="content.html#password-lab">Password security</a></li>
+            <li><a href="content.html#mfa">Multi-factor authentication</a></li>
+          </ul>
+        </div>
+        <div>
+          <p><strong>Stay curious</strong></p>
+          <ul>
+            <li><a href="content.html#password-lab">Password lab</a></li>
+            <li><a href="resources.html#quiz">Test your knowledge</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="small">
+        <span>&copy; 2026 CyberSafe. IT 111 Final Project. Group members: Labanon, Porio, Siva, Telmo</span>
       </div>
     </div>
-
-    <h3 class="u17">Which second factor should you use?</h3>
-    <p class="muted">MFA comes in several forms. They are not equally strong, so pick the strongest one an account offers.</p>
-
-    <div class="paths">
-      <article class="path">
-        <p class="label">Good</p>
-        <h3>Text message (SMS) code</h3>
-        <p class="muted">A code is texted to your phone. It is easy to set up, but codes can be intercepted or a phone number can be taken over. Better than no MFA at all.</p>
-        <ul class="chips">
-          <li>Easy</li>
-          <li>Weakest option</li>
-        </ul>
-      </article>
-
-      <article class="path">
-        <p class="label">Better</p>
-        <h3>Authenticator app</h3>
-        <p class="muted">An app on your phone generates a new short-lived code every few seconds. It works without a signal and is harder to hijack than SMS.</p>
-        <ul class="chips">
-          <li>Free</li>
-          <li>Works offline</li>
-        </ul>
-      </article>
-
-      <article class="path lime">
-        <p class="label">Best</p>
-        <h3>Passkeys &amp; security keys</h3>
-        <p>A passkey or a physical key proves it&rsquo;s really you and only works on the real website, so fake login pages can&rsquo;t steal it.</p>
-        <ul class="chips">
-          <li>Phishing-resistant</li>
-          <li>Not on every site yet</li>
-        </ul>
-      </article>
-    </div>
-  </div>
-</section>
-
-
-</main>
-
-<!-- ===== FOOTER (same on every page) ===== -->
-<footer>
-  <div class="wrap">
-    <div class="cols">
-      <div>
-        <a class="logo" href="index.html">cyber<span>safe</span></a>
-        <p>"Think Secure. Stay Safe."</p>
-      </div>
-      <div>
-        <p>Explore</p>
-        <ul>
-          <li><a href="content.html#password-lab">Password security</a></li>
-          <li><a href="content.html#mfa">Multi-factor authentication</a></li>
-        </ul>
-      </div>
-      <div>
-        <p>Stay curious</p>
-        <ul>
-          <li><a href="content.html#password-lab">Password lab</a></li>
-          <li><a href="resources.html#quiz">Test your knowledge</a></li>
-        </ul>
-      </div>
-    </div>
-    <p>&copy; 2026 CyberSafe. IT 111 Final Project. Group members: TODO names</p>
-  </div>
-</footer>
+  </footer>
 
 </body>
 </html>
